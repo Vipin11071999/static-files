@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 6,
   "minClient": 2,
   "apps": {
     "com.instagram.android": {
@@ -127,6 +127,22 @@
       },
       "counting": {
         "pagerViewIds": ["com.snapchat.android:id/spotlight_view_pager"]
+      }
+    },
+    "com.zhiliaoapp.musically": {
+      "surfaces": {
+        "REELS_PLAYER": [
+          {
+            "anyOf": [
+              { "descEquals": "Home", "selected": true },
+              { "descEquals": "Friends", "selected": true },
+              { "descEquals": "For You", "selected": true }
+            ]
+          }
+        ],
+        "DIRECT_INBOX": [
+          { "anyOf": [{ "descEquals": "Inbox", "selected": true }] }
+        ]
       }
     }
   }
