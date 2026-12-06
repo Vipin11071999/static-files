@@ -1,1 +1,1 @@
-{"keyId":"dev-2026-11-a","signature":"ZJ3qy6v5tED4u9MfzNj50nAzH9/K1r/t8B0iApGI+ang8NSU5C9KOGdbtSIJdjHNxbozc/exrkOT9Gn30PxfDQ=="}
+{"keyId":"rel-2026-11-a","signature":"4SDyAJP2z8u5aOGaCyhIK5jp9a/Esu+HqWi4QYNs3BDthCmaAtUB8K9d2PYscbTjVKmSREzks6cQbxXtOhByDA=="}
